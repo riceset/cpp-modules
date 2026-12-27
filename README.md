@@ -29,6 +29,22 @@ make
 ./megaphone "hello from C++"
 ```
 
+Actual output from the compiled exercise:
+
+```text
+HELLO FROM C++
+```
+
+The exercise converts each character with `std::toupper`, casting to `unsigned char` before conversion:
+
+```cpp
+for (int j = 0; argv[i][j] != '\0'; ++j) {
+    argv[i][j] = std::toupper(static_cast<unsigned char>(argv[i][j]));
+}
+```
+
+Source: [module_00/ex00/megaphone.cpp](module_00/ex00/megaphone.cpp).
+
 The exercise Makefiles use C++98 and strict compiler warnings. Build each exercise independently; there is no single root executable. See the [Makefile example](module_00/ex00/Makefile).
 
 Coursework intended as a personal learning record; please follow your school's academic integrity rules.
