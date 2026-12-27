@@ -2,6 +2,11 @@
 
 <p align="center"><b><i>C++98 exercises from the 42 curriculum, from classes to algorithms.</i></b></p>
 
+<p align="center"><img src="docs/assets/demo.png" alt="Actual output from the compiled C++98 megaphone exercise." width="760"></p>
+
+*Actual output from the compiled C++98 megaphone exercise. Terminal transcript rendered as PNG.*
+
+
 ## Structure
 
 The repository contains the ten modules of the C++ track. Each exercise has its own source files and Makefile.
